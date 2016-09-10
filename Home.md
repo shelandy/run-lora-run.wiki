@@ -3,6 +3,7 @@ Welcome to the run-lora-run wiki!
 * 愛地球 
 * for fun 
 * 顯示自己是真maker/hacker 而非嘴炮豬公
+
 # 需求
 ## 硬體
 基本上需要一個無線電話+2個arduino而且話機上有mic 孔 ，我們可能需要產生440hz 的電話音頻 ，加上我們要的數位信號轉音頻合在一起（這邊是D->A)另一端做(A->D) 就成了（也許需要把440hz濾掉) 。
