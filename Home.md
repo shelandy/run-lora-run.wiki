@@ -1,6 +1,7 @@
 Welcome to the run-lora-run wiki!
 
-[中文版請看此](./Home_zhTW.md)
+[中文版請看此](./Home_zhTW)
+
 # Why doing so?
 * sustainable living style
 * for fun 
