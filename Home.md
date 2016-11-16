@@ -1,4 +1,4 @@
-Welcome to the run-lora-run wiki!
+# Welcome to the run-lora-run wiki!
 
 [中文版請看此](./Home_zhTW)
 
